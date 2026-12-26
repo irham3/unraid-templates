@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>xenkio</Name>
+  <Repository>ghcr.io/irham3/xenkio:latest</Repository>
+  <Registry>https://github.com/irham3/xenkio/pkgs/container/xenkio</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/irham3/xenkio/issues</Support>
+  <Project>https://github.com/irham3/xenkio</Project>
+  <ReadMe>https://github.com/irham3/xenkio#self-host-it</ReadMe>
+  <License>AGPL-3.0</License>
+  <Overview>Xenkio is a set of PDF, image, video, audio, text and developer tools that run in your browser. Merge and redact PDFs, compress images, trim video or format JSON. The container serves static files and stores nothing, so there is no account, database or appdata folder. AI tools download their model to your browser the first time you use them. Put it behind HTTPS for full use: over plain HTTP, browsers block the camera, microphone, video tools, Office to PDF and offline use. The link shortener and HTTP status checker do not work on a self-hosted copy.</Overview>
+  <Category>Productivity: Tools:Utilities</Category>
+  <ExtraSearchTerms>pdf merge compress redact image converter background remover ocr json ffmpeg offline privacy</ExtraSearchTerms>
+  <Icon>https://raw.githubusercontent.com/irham3/unraid-templates/main/xenkio.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/irham3/xenkio/master/docs/demo/merge-pdf-offline.gif</Screenshot>
+  <WebUI>http://[IP]:[PORT:80]</WebUI>
+  <Config Name="WebUI Port" Target="80" Default="8080" Mode="tcp" Description="Port for the web interface." Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+</Container>

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>I build Xenkio, an open source set of PDF, image, video and developer tools that run in the browser. This repository holds its Unraid template.</Profile>
+  <Icon>https://raw.githubusercontent.com/irham3/unraid-templates/main/icon.svg</Icon>
+  <WebPage>https://xenkio.com</WebPage>
+</CommunityApplications>
